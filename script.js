@@ -130,6 +130,15 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.hidden = false; modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('modal-open');
   }
   function closeRoomModal() { modal.hidden = true; modal.setAttribute('aria-hidden', 'true'); document.body.classList.remove('modal-open'); }
+  function selectRoom(input) {
+    if (!input || input.disabled) return;
+    input.checked = true;
+    state.room = input.value; state.pkg = null; state.startHour = null;
+    document.querySelectorAll('.room-card').forEach(c => c.classList.toggle('is-active', c.dataset.id === state.room));
+    $('roomErr').hidden = true;
+    $('availNote').textContent = 'Đang tải giá và giờ trống...';
+    refreshBusy();
+  }
   $('roomGrid').addEventListener('click', (e) => {
     const details = e.target.closest('[data-room-details]');
     if (details) { e.preventDefault(); e.stopPropagation(); openRoomModal(details.dataset.roomDetails); }
@@ -137,14 +146,11 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-close-room-modal]').forEach(el => el.addEventListener('click', closeRoomModal));
   $('roomModalPrev').addEventListener('click', () => { const g = galleryOf(modalRoom); modalIndex = (modalIndex - 1 + g.length) % g.length; renderRoomModal(); });
   $('roomModalNext').addEventListener('click', () => { const g = galleryOf(modalRoom); modalIndex = (modalIndex + 1) % g.length; renderRoomModal(); });
-  $('roomModalBook').addEventListener('click', () => { closeRoomModal(); if (modalRoom.bookable === false) { window.location.href = `tel:${C.HOTLINE}`; return; } const input = document.querySelector(`input[name="room"][value="${modalRoom.id}"]`); if (input) { input.checked = true; input.dispatchEvent(new Event('change', { bubbles: true })); } $('chon-phong').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  $('roomModalBook').addEventListener('click', () => { closeRoomModal(); if (modalRoom.bookable === false) { window.location.href = `tel:${C.HOTLINE}`; return; } const input = document.querySelector(`input[name="room"][value="${modalRoom.id}"]`); selectRoom(input); $('chon-phong').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeRoomModal(); });
   $('roomGrid').addEventListener('change', (e) => {
     if (!e.target.matches('input[name="room"]') || e.target.disabled) return;
-    state.room = e.target.value; state.pkg = null; state.startHour = null;
-    document.querySelectorAll('.room-card').forEach(c => c.classList.toggle('is-active', c.dataset.id === state.room));
-    $('roomErr').hidden = true;
-    refreshBusy();
+    selectRoom(e.target);
   });
 
   /* ---------- Ngày ---------- */
