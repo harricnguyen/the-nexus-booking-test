@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demo-booking.html
+
+Sitemap: https://the-nexus-booking.grownmangrove8.chatgpt.site/sitemap.xml

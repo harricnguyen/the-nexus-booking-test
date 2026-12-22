@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt phòng trực tuyến — The Nexus</title>
+  <meta name="description" content="Xem ảnh thật từng phòng, chọn lịch trống và đặt phòng trực tuyến tại The Nexus. Hệ thống giữ phòng 10 phút để bạn hoàn tất thanh toán.">
+  <meta name="theme-color" content="#6B4423">
+  <link rel="canonical" href="https://the-nexus-booking.grownmangrove8.chatgpt.site/dat-phong.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-booking">
+
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="topbar__brand" href="index.html"><span class="topbar__logo-text">THE NEXUS</span></a>
+    <p class="topbar__page-label">
+      <span class="topbar__live-dot" aria-hidden="true"></span>
+      Khu xem phòng và đặt lịch
+    </p>
+    <a class="btn topbar__cta" href="index.html">Về trang chủ</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true" style="background-image: url('assets/hero.jpg');"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__inner">
+    <div class="hero__content">
+      <p class="hero__stamp">The Nexus · 17 phòng tại 3 khu vực Sài Gòn</p>
+      <h1 class="hero__title">Xem đúng phòng, chọn đúng giờ, <mark>đặt là giữ lịch</mark></h1>
+      <p class="hero__live">
+        <span class="live-badge">THEO GIỜ · QUA ĐÊM · THEO NGÀY</span>
+        <span class="hero__meta">Chọn giờ trống, giữ phòng 10 phút, không cần chờ tư vấn</span>
+      </p>
+    </div>
+  </div>
+  <aside class="hero__cards">
+    <ul class="info-list">
+      <li><span>Căn lưu trú</span><strong>Nhiều căn, nhiều phong cách, chọn đúng nơi bạn muốn ở</strong></li>
+      <li><span>Hình thức</span><strong>Thuê giờ, Sale ngày, Qua đêm, Ngày</strong></li>
+      <li><span>Cách đặt</span><strong>Chọn lịch → Giữ phòng 10 phút → Thanh toán QR</strong></li>
+    </ul>
+    <a class="btn btn--primary" href="#chon-phong">Xem phòng và lịch trống</a>
+  </aside>
+</section>
+
+<section class="proof-strip" aria-label="Thông tin nhanh về The Nexus">
+  <div class="proof-strip__inner">
+    <div><strong>17 phòng</strong><span>Nhiều phong cách để chọn</span></div>
+    <div><strong>3 khu vực</strong><span>Kỳ Đồng · Trần Hữu Trang · Điện Biên Phủ</span></div>
+    <div><strong>Ảnh phòng thật</strong><span>Xem từng phòng trước khi đặt</span></div>
+    <div><strong>Lịch đồng bộ</strong><span>Giữ phòng 10 phút khi tạo booking</span></div>
+  </div>
+</section>
+
+<section class="lp-section" id="he-thong-phong">
+  <div class="lp-section__inner">
+    <div class="lp-heading" data-reveal>
+      <p class="depth-label">The Nexus là gì?</p>
+      <h2>Một nơi để chọn nhiều căn lưu trú, <span class="grad">không phải hỏi từng nhà</span></h2>
+      <p class="lead">Bạn xem ảnh thật, tiện nghi, mức giá và lịch trống của từng phòng. Chọn xong thì tạo phiên giữ lịch, thanh toán đủ 100% và gửi mã qua Zalo vận hành để xác nhận.</p>
+    </div>
+
+    <div class="property-grid" data-reveal>
+      <article class="property-card property-card--featured">
+        <span class="property-card__eyebrow">Đặt trực tuyến ngay</span>
+        <h3>Kỳ Đồng</h3>
+        <p>7 phòng có bếp riêng, máy chiếu Netflix; lựa chọn bồn tắm, ban công hoặc cửa sổ lớn.</p>
+        <a href="#chon-phong">Xem phòng Kỳ Đồng</a>
+      </article>
+      <article class="property-card">
+        <span class="property-card__eyebrow">Đang cập nhật giá trực tuyến</span>
+        <h3>Trần Hữu Trang</h3>
+        <p>5 phòng có giường 1m6, bếp và toilet riêng. Khách vẫn xem đầy đủ ảnh trước khi liên hệ giữ phòng.</p>
+        <a href="#chon-phong">Xem phòng Trần Hữu Trang</a>
+      </article>
+      <article class="property-card">
+        <span class="property-card__eyebrow">Đang cập nhật giá trực tuyến</span>
+        <h3>Điện Biên Phủ</h3>
+        <p>5 phòng riêng tư, có bếp và chỗ đậu xe máy; phù hợp nghỉ ngắn hoặc qua đêm.</p>
+        <a href="#chon-phong">Xem phòng Điện Biên Phủ</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section lp-section--warm" id="nhu-cau">
+  <div class="lp-section__inner">
+    <div class="lp-heading" data-reveal>
+      <p class="depth-label">Chọn theo nhu cầu</p>
+      <h2>Ở vài giờ, qua đêm hay nguyên ngày <span class="grad">đều có gói rõ ràng</span></h2>
+    </div>
+    <div class="need-grid" data-reveal>
+      <article><strong>3–5 giờ</strong><h3>Nghỉ ngắn, riêng tư</h3><p>Chọn giờ bắt đầu còn trống và xem tổng tiền trước khi tạo booking.</p></article>
+      <article><strong>Qua đêm</strong><h3>Chọn giờ vào linh hoạt</h3><p>Có gói qua đêm sale hoặc ở 12 tiếng, phù hợp từng lịch trình.</p></article>
+      <article><strong>Theo ngày</strong><h3>Ở dài và thoải mái hơn</h3><p>Gói sale ngày hoặc từ trưa đến sáng hôm sau, có bếp riêng để sử dụng.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="trai-nghiem">
+  <div class="process__inner">
+    <div class="process__head" data-reveal>
+      <p class="depth-label">Trải nghiệm</p>
+      <h2>Một lượt đặt tại The Nexus <span class="grad">có gì?</span></h2>
+      <p class="lead">Một nơi để xem nhiều căn, chọn đúng lịch và nhận hướng dẫn đến căn đã đặt.</p>
+    </div>
+    <ol class="timeline" data-reveal>
+      <li class="timeline__item">
+        <b class="timeline__time">Chiều</b>
+        <div>
+          <h3>Nhận phòng &amp; Netflix chill <span class="tag tag--light">Thư giãn</span></h3>
+          <p>Nằm trên giường 1m6, bật máy chiếu Netflix, không ai làm phiền.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <b class="timeline__time">Tối</b>
+        <div>
+          <h3>Nấu ăn bếp riêng &amp; Tắm thư giãn <span class="tag tag--accent">Riêng tư</span></h3>
+          <p>Mỗi căn có bếp riêng và toilet riêng; phòng K001 có thêm bồn tắm nằm. Bạn xem ảnh và chọn đúng cơ sở trước khi đặt.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <b class="timeline__time">Sáng</b>
+        <div>
+          <h3>Ngủ nướng đến 9–10h <span class="tag tag--light">Thong thả</span></h3>
+          <p>Trả phòng muộn với gói Qua đêm và Ngày. Chỗ đậu xe máy tiện lợi ngay tại nhà.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="process" id="quy-trinh" style="background: #F8F5F2; padding-top: 0;">
+  <div class="process__inner">
+    <div class="process__head" data-reveal>
+      <p class="depth-label">Quy trình & Ưu đãi</p>
+      <h2>Thông tin cần biết <span class="grad">trước khi đặt</span></h2>
+    </div>
+    
+    <div class="info-grid" data-reveal style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+      <div class="info-card" style="background: #fff; padding: 2rem; border-radius: 12px; border: 1px solid #EBE5DF;">
+        <h3>🎁 Ưu đãi kèm theo</h3>
+        <ul style="margin-top: 1rem; padding-left: 1.2rem; line-height: 1.8;">
+          <li>Khách thuê <strong>3 - 5h</strong>: Tặng 2 chai nước suối và bsc.</li>
+          <li>Khách thuê trên <strong>6h</strong> (Sale ngày, Qua đêm, Theo ngày): Tặng thêm mì ly.</li>
+        </ul>
+      </div>
+
+      <div class="info-card" style="background: #fff; padding: 2rem; border-radius: 12px; border: 1px solid #EBE5DF;">
+        <h3>📋 Quy trình Booking</h3>
+        <ol style="margin-top: 1rem; padding-left: 1.2rem; line-height: 1.8;">
+          <li>Chọn phòng, giờ trống trên web và điền thông tin.</li>
+          <li>Hệ thống mở phiên thanh toán và giữ lịch tạm trong <strong>10 phút</strong>.</li>
+          <li>Thanh toán đủ <strong>100%</strong>, sau đó gửi mã qua Zalo vận hành để được xác nhận.</li>
+          <li>Nhận hướng dẫn check-in tự động trước giờ vào.</li>
+        </ol>
+        <p style="margin-top: 1rem; font-size: 0.95rem; color: var(--color-text-light);">
+          * Nếu cần tư vấn gấp, bạn hãy nhắn tin qua Zalo / gọi Hotline: <strong>0898.994.339</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ĐẶT PHÒNG ===== -->
+<section class="form-sec" id="chon-phong">
+  <div class="form-sec__inner">
+    <div class="form-head" data-reveal>
+      <p class="depth-label">Đặt phòng ngay</p>
+      <h2>Chọn lịch trống và <span class="grad">giữ phòng liền tay</span>.</h2>
+      <p class="lead">Lịch đồng bộ trực tiếp với sổ phòng. Giữ phòng 10 phút để bạn chuyển khoản thanh toán.</p>
+    </div>
+
+    <form class="booking-form" id="bookingForm" novalidate>
+
+      <div class="form-card" data-reveal>
+        <div class="form-card__head"><span class="form-card__step">01</span><h3>Chọn phòng</h3></div>
+        <div class="room-grid" id="roomGrid" role="radiogroup" aria-label="Chọn phòng"></div>
+        <p class="field__err" id="roomErr" hidden>Vui lòng chọn phòng.</p>
+      </div>
+
+      <div class="form-card" data-reveal data-reveal-delay="40">
+        <div class="form-card__head"><span class="form-card__step">02</span><h3>Ngày &amp; hình thức thuê</h3></div>
+
+        <div class="field" id="stayDateField">
+          <label for="stay_date_display">Ngày nhận phòng <span class="req">*</span></label>
+          <div class="date-input">
+            <input type="text" id="stay_date_display" name="stay_date_display" inputmode="numeric" maxlength="10" placeholder="ngày/tháng/năm" autocomplete="off" aria-describedby="dateFormatHint dateErr">
+            <button type="button" class="date-input__button" id="stay_date_picker" aria-label="Mở lịch để chọn ngày">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M3.5 9h17M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg>
+            </button>
+            <input type="date" id="stay_date" name="stay_date" tabindex="-1" aria-hidden="true">
+          </div>
+          <small class="field__hint" id="dateFormatHint">Nhập theo dạng ngày/tháng/năm, ví dụ 20/12/2026.</small>
+          <p class="field__err" id="dateErr" hidden>Ngày chưa đúng. Vui lòng nhập theo dạng ngày/tháng/năm.</p>
+        </div>
+
+        <div class="pkg-list" id="pkgList"></div>
+        <div class="chips-wrap" id="chipsWrap" hidden>
+          <p class="sub-label" id="chipsLabel">Giờ vào</p>
+          <div class="chips" id="chips"></div>
+        </div>
+
+        <p class="avail-note" id="availNote">Chọn phòng và ngày để xem giá, giờ trống.</p>
+        <p class="field__err" id="slotErr" hidden></p>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="adults">Người lớn <span class="req">*</span></label>
+            <input type="number" id="adults" name="adults" min="1" value="2">
+          </div>
+          <div class="field">
+            <label for="children">Trẻ em</label>
+            <input type="number" id="children" name="children" min="0" value="0">
+          </div>
+        </div>
+
+        <div class="price-box" id="priceBox" hidden>
+          <div class="price-box__time"><span>Thời gian ở</span><strong id="priceTime"></strong></div>
+          <div><span>Tổng thanh toán</span><strong id="priceDeposit">0đ</strong></div>
+          <strong id="priceTotal" style="display:none;"></strong>
+        </div>
+      </div>
+
+      <div class="form-card" data-reveal data-reveal-delay="40">
+        <div class="form-card__head"><span class="form-card__step">03</span><h3>Thông tin liên hệ</h3></div>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Họ và tên <span class="req">*</span></label>
+            <input id="name" name="name" type="text" placeholder="Nguyễn Văn A" autocomplete="name">
+            <p class="field__err" hidden>Vui lòng nhập họ tên.</p>
+          </div>
+          <div class="field">
+            <label for="phone">Số điện thoại <span class="req">*</span></label>
+            <input id="phone" name="phone" type="tel" placeholder="0912 345 678" autocomplete="tel">
+            <p class="field__err" hidden>Số điện thoại 10 chữ số.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="special_requests">Ghi chú (trang trí sinh nhật, yêu cầu đặc biệt...)</label>
+          <textarea id="special_requests" name="special_requests" rows="3" placeholder="Ghi chú thêm cho The Nexus..."></textarea>
+        </div>
+        <div style="display:none" aria-hidden="true"><input name="website" id="hp" type="text" tabindex="-1" autocomplete="off"></div>
+
+        <button class="btn btn--primary btn--block submit-btn" type="submit" id="submitBtn">
+          <span>Tạo phiên thanh toán 10 phút</span>
+        </button>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+      </div>
+    </form>
+
+    <!-- SAU KHI GIỮ PHÒNG -->
+    <div class="success-state" id="successState" hidden>
+      <div class="success-state__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+      </div>
+      <h2 class="success-state__title">Đã tạo phiên thanh toán</h2>
+      <p class="success-state__desc" id="holdSummary"></p>
+
+      <div class="hold-timer">Còn lại <b id="holdCountdown">10:00</b> để thanh toán</div>
+
+      <p style="margin-bottom: 24px; font-size: 1.1rem; color: var(--text);">
+        Mã đặt phòng của bạn là: <strong id="holdCodeDisplay" style="color: var(--primary); font-size: 1.3rem;">...</strong>
+      </p>
+
+      <div class="qr-container" id="qrContainer">
+        <img id="paymentQr" alt="Mã QR thanh toán booking The Nexus">
+        <div class="qr-info">
+          <p><b>Chuyển đủ: <span id="paymentAmount">0đ</span></b></p>
+          <p>Nội dung: <strong id="paymentContent">THE NEXUS</strong></p>
+          <p id="paymentBank"></p>
+        </div>
+      </div>
+
+      <a href="#" id="zaloBtn" class="btn btn--primary btn--block zalo-submit" target="_blank" rel="noopener noreferrer">
+        Gửi mã booking qua Zalo 0898.994.339
+      </a>
+
+      <p id="zaloCopyStatus" class="success-state__note" aria-live="polite">Khi bấm mở Zalo, hệ thống sẽ sao chép sẵn mã và thông tin booking để bạn chỉ cần dán rồi gửi.</p>
+
+      <p class="success-state__note">Bạn cần thanh toán đủ <b>100%</b>. Zalo dùng để gửi mã và biên nhận cho bộ phận vận hành kiểm tra; chỉ khi giao dịch được xác nhận, booking mới chính thức và lịch phòng mới được khóa.</p>
+      <p class="success-state__urgent">Cần hỗ trợ gấp? Gọi hotline <a href="tel:0898994339">0898.994.339</a></p>
+    </div>
+
+    <div class="success-state" id="expiredState" hidden>
+      <h2 class="success-state__title">Hết thời gian giữ phòng</h2>
+      <p class="success-state__desc">Phòng đã được nhả lại. Bạn chọn lịch lại giúp mình nhé.</p>
+      <button type="button" class="btn btn--primary" id="retryBtn">Đặt lại</button>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section lp-section--faq" id="faq">
+  <div class="lp-section__inner lp-section__inner--narrow">
+    <div class="lp-heading" data-reveal>
+      <p class="depth-label">Câu hỏi trước khi đặt</p>
+      <h2>Thông tin cần biết <span class="grad">để đặt cho đúng</span></h2>
+    </div>
+    <div class="faq-list" data-reveal>
+      <details open><summary>Booking khi nào được xác nhận?</summary><p>Sau khi bạn thanh toán đủ 100% và bộ phận vận hành kiểm tra giao dịch. Mã giữ phòng chưa phải là booking chính thức nếu chưa xác nhận thanh toán.</p></details>
+      <details><summary>Nếu hết 10 phút chưa thanh toán thì sao?</summary><p>Phiên giữ phòng hết hạn và lịch được nhả lại để khách khác chọn. Bạn có thể tạo lại nếu khung giờ vẫn còn trống.</p></details>
+      <details><summary>Tại sao phải gửi mã qua Zalo?</summary><p>Zalo vận hành dùng mã booking để đối chiếu đúng phòng, đúng giờ và biên nhận thanh toán trước khi khóa lịch chính thức.</p></details>
+      <details><summary>Ảnh hiển thị có đúng với từng phòng không?</summary><p>Mỗi phòng có một bộ ảnh riêng. Bạn bấm “Xem ảnh & chi tiết” để xem đầy đủ ảnh của đúng phòng đó.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="room-modal" id="roomModal" hidden aria-hidden="true">
+  <div class="room-modal__backdrop" data-close-room-modal></div>
+  <section class="room-modal__panel" role="dialog" aria-modal="true" aria-labelledby="roomModalTitle">
+    <button class="room-modal__close" type="button" aria-label="Đóng" data-close-room-modal>×</button>
+    <div class="room-modal__gallery">
+      <img id="roomModalImage" alt="Ảnh phòng">
+      <button class="room-modal__nav room-modal__nav--prev" type="button" id="roomModalPrev" aria-label="Ảnh trước">‹</button>
+      <button class="room-modal__nav room-modal__nav--next" type="button" id="roomModalNext" aria-label="Ảnh tiếp">›</button>
+      <div class="room-modal__counter" id="roomModalCounter"></div>
+    </div>
+    <div class="room-modal__content">
+      <p class="depth-label" id="roomModalProperty"></p>
+      <h2 id="roomModalTitle"></h2>
+      <p class="room-modal__tag" id="roomModalTag"></p>
+      <div class="room-modal__amenities" id="roomModalAmenities"></div>
+      <p class="room-modal__note" id="roomModalNote"></p>
+      <button class="btn btn--primary btn--block" type="button" id="roomModalBook">Chọn phòng này để đặt</button>
+    </div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <strong>THE NEXUS · Hệ thống lưu trú Sài Gòn</strong>
+    <span><a href="index.html">Trang chủ</a> · <a href="#chon-phong">Đặt phòng</a> · <a href="#faq">Câu hỏi thường gặp</a></span>
+    <span>Hotline / Zalo: <a href="tel:0898994339">0898.994.339</a></span>
+    <span>14/38e Kỳ Đồng, Phường Nhiêu Lộc (Quận 3 cũ)</span>
+  </div>
+</footer>
+
+<a class="mobile-booking-cta" href="#chon-phong">Xem phòng trống · Đặt ngay</a>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
